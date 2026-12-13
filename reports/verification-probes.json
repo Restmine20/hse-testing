@@ -1,0 +1,14 @@
+{
+  "fail_stop": {
+    "exit_code": 1,
+    "checks_executed": [
+      "black"
+    ],
+    "report_status": "FAIL / INCOMPLETE"
+  },
+  "unreviewed_bandit_finding": {
+    "exit_code": 1,
+    "injected_code_executed": false,
+    "rejected": true
+  }
+}

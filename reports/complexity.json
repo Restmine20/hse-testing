@@ -1,0 +1,317 @@
+[
+  {
+    "file": "src/ru/hse/OperationException.py",
+    "method": "OperationException.__init__",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/OperationException.py",
+    "method": "OperationException.to_result_string",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/OperationException.py",
+    "method": "OperationException.__str__",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAccountDataSource.py",
+    "method": "IAccountDataSource.withdraw",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAccountDataSource.py",
+    "method": "IAccountDataSource.deposit",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAccountDataSource.py",
+    "method": "IAccountDataSource.get_balance",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "method": "IAuthorizationSource.register",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "method": "IAuthorizationSource.login",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "method": "IAuthorizationSource.logout",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "method": "IAuthorizationSource.ping",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse.__init__",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse.to_result_string",
+    "complexity": 3
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse.from_string",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse._parse_response",
+    "complexity": 5
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse.code_to_error_message",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse.__str__",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse._response_to_string",
+    "complexity": 4
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "method": "OperationResponse._response_from_string",
+    "complexity": 4
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.__init__",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.get_login",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.get_active_session",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account._normalise_response",
+    "complexity": 4
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.withdraw",
+    "complexity": 2
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.deposit",
+    "complexity": 2
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.get_balance",
+    "complexity": 2
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "method": "Account.init_data_storage",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.__init__",
+    "complexity": 2
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient._post",
+    "complexity": 2
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.withdraw",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.deposit",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.get_balance",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.register",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.login",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.logout",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient._can_connect",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "method": "ApiClient.ping",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.__init__",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.get_encoded_password",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.init",
+    "complexity": 4
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager._record_error",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager._authenticate",
+    "complexity": 5
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager._cache_account",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.register",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.login",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager._auth_source",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager._account_response",
+    "complexity": 3
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager._checked_response",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.call_register",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.call_login",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.call_logout",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.logout",
+    "complexity": 4
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.register_exception",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "method": "AccountManager.get_exceptions",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.__init__",
+    "complexity": 3
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.get_account_manager",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client._handle_errors",
+    "complexity": 3
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.register",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.login",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.logout",
+    "complexity": 1
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client._balance_result",
+    "complexity": 3
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.get_balance",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.withdraw",
+    "complexity": 0
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "method": "Client.deposit",
+    "complexity": 0
+  }
+]

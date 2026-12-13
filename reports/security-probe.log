@@ -1,0 +1,4 @@
+Raw Bandit exit code: 1
+Findings by rule: {'B101': 166, 'B105': 34, 'B404': 2, 'B602': 1, 'B603': 1, 'B607': 1}
+Reviewed: 202; unexpected: 3
+Full raw output: /private/tmp/task6-probe-dess889i/audit/bandit-tests.json

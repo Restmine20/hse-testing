@@ -1,0 +1,4 @@
+Raw Bandit exit code: 1
+Findings by rule: {'B101': 177, 'B105': 34, 'B404': 1, 'B603': 1}
+Reviewed: 213; unexpected: 0
+Full raw output: /Users/ivankovalev/hse/окит/Task 6/reports/local/bandit-tests.json

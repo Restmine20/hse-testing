@@ -1,0 +1,21 @@
+{
+  "pyrefly.toml": "4d9d46fabf3a6cc70135a0309968f634c9b59cf898b178ad782430d4144cae56",
+  "pytest.ini": "269b3ae438e51e00eeed61dece12c0c6ca22fb70faff89319d15db71eeef39de",
+  "requirements.txt": "46cbd8a9a54820c8d87cac5950ef410e3c7178690cb4832aa87e88cc609e3e5a",
+  "src/ru/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/ru/hse/Account.py": "6e5dcbc979f72f52fcf1cde0eba48d7db00c4f63989a4ecbe5265a9aa587ccf6",
+  "src/ru/hse/IAccountDataSource.py": "c2d421e5cd9ca6a3828c3131fa5c33ae3090de4721006b93c218f0d06eaaf4bb",
+  "src/ru/hse/IAuthorizationSource.py": "ff1ee52792d25143635653c27aee904f72c0b94e6e1bbf1307a554a5a19bdff3",
+  "src/ru/hse/OperationException.py": "90bf2bdef8f0f0c002a6077732bba3955c267c0a147c326213560aa3b8ca84e8",
+  "src/ru/hse/OperationResponse.py": "4586628b01f3cde13642df40b20d3840127ab79e9b240af89530c3b172dea609",
+  "src/ru/hse/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/ru/hse/client/AccountManager.py": "11c82114884ff2c84401d3327ba6671b24830479f5f0caf97d10afc64969a059",
+  "src/ru/hse/client/ApiClient.py": "24f41043d63a7b1ac55c1a64ebd7a455604b61c4812823610e71ec74aabea52a",
+  "src/ru/hse/client/Client.py": "b60288499b3fc30076a02f5c63dedfc3ba1835e4a6fddf96d002d27c7aabac93",
+  "src/ru/hse/client/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "tests/ru/hse/client/TestServerClientSystem.py": "82e0292e1d0aa0d39587128da29c808af7c32de6476871ae3b1930019612b831",
+  "tests/ru/hse/client/TestServerlessAccountManagerAuth.py": "d2ccd0087754e320ddeb1dec9c50e4724fa45e8788190b5647edbb1427ac41fe",
+  "tests/ru/hse/client/TestServerlessAccountModuleData.py": "1b5b796fccb186b6d153211c52a8640caab9a98f4408fe2849b58ec9672b1e50",
+  "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py": "1f5f9196bde588a73d9160c70d1b7ac823424a29c5e0aad5df92223821441f70",
+  "tests/ru/hse/client/TestServerlessClientIntegrationData.py": "04a9d2bb9e9c2cf9c6f422f59a72434b328c6129e2e593b0f4dbc32a5fa3d74b"
+}

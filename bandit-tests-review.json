@@ -1,0 +1,22 @@
+{
+  "dummy_password_values": [
+    "somePassword",
+    "wrongPassword",
+    "secret"
+  ],
+  "dummy_password_files": [
+    "tests/ru/hse/client/TestApiClient.py",
+    "tests/ru/hse/client/TestServerlessAccountManagerAuth.py",
+    "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py",
+    "tests/ru/hse/client/TestServerlessClientIntegrationData.py"
+  ],
+  "reviewed_files": {
+    "tests/conftest.py": {
+      "sha256": "95ca7c56d00990c5d17c09aac0dc81f780ddc5e005fb3b7084f82c63c56e6e7d",
+      "rules": {
+        "B404": "subprocess is needed solely to start the supplied Java test server; reviewed fixture is pinned by SHA-256",
+        "B603": "absolute executable from shutil.which; fixed -jar argument and bundled JAR path; shell is disabled; reviewed fixture is pinned by SHA-256"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "environment": {
+    "timestamp_utc": "2026-12-13T13:52:26.707616+00:00",
+    "origin": "local",
+    "python": "3.12.15 (main, Sep 30 2026, 22:04:19) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "versions": {
+      "black": "26.12.0",
+      "flake8": "7.5.0",
+      "flake8-cognitive-complexity": "0.1.0",
+      "pyrefly": "1.5.3",
+      "vulture": "2.16",
+      "bandit": "1.9.4",
+      "pytest": "8.1.1",
+      "requests": "2.32.5",
+      "types-requests": "2.33.0.20261030"
+    },
+    "source_sha256": {
+      "src/ru/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/ru/hse/Account.py": "53d4c336fffb189faba6b9d5a5483a785eb7dc15aae4c516140939a59f4b272f",
+      "src/ru/hse/IAccountDataSource.py": "81bced312e29af29d5e8123dc924bba5b7983f5b758e0b7fd7624f98e515e804",
+      "src/ru/hse/IAuthorizationSource.py": "2fa471815540e26965f21fa316bf771dc450d82a2f4fd6502c342c1d1d15a7be",
+      "src/ru/hse/OperationException.py": "6ebfad277ff5cbf7d38b189f99077153fabde02f6dede342002990d9f2e90018",
+      "src/ru/hse/OperationResponse.py": "6ad5e904e44f154179d958fef92040cffff271c89c7aa335df863292ab75b04e",
+      "src/ru/hse/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/ru/hse/client/AccountManager.py": "e65d021f3b9e53c3da6e759027275d2b6e45417658e9ac2454f7e81b0679db83",
+      "src/ru/hse/client/ApiClient.py": "7691470c9ba66cdf490b6e36be796a6f57464686458f11343b74d3ca70a9a203",
+      "src/ru/hse/client/Client.py": "fa9107c03e81a5658f7ecf508ea4ef5da45192fa13629c90ae78ed60656cf10a",
+      "src/ru/hse/client/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/ru/hse/client/__pycache__/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tests/conftest.py": "95ca7c56d00990c5d17c09aac0dc81f780ddc5e005fb3b7084f82c63c56e6e7d",
+      "tests/ru/hse/client/TestAccountManagerRegression.py": "9ec5bed374c4fae12b1f32f8f7ef443d8cd55a88e7c58b77852a66292a57f8ce",
+      "tests/ru/hse/client/TestApiClient.py": "154881078b949eee46a87d70bbce690b904c9fed3a8578f2175f8e8f40b73f3b",
+      "tests/ru/hse/client/TestOperationResponse.py": "6f083147be26b51142774618971f2a81e4f079d23e5be52525b9841b4fafe6eb",
+      "tests/ru/hse/client/TestServerClientSystem.py": "7e38987633e616297d6c19c71dcee9556bed6727fe7eb0f83c5c63694146a6c2",
+      "tests/ru/hse/client/TestServerReadiness.py": "8b6cae4fa30a81758702d0f045c9dddaf207a6d84f599aaa392a14d0a601934e",
+      "tests/ru/hse/client/TestServerlessAccountManagerAuth.py": "f7d1cabb41198ee19fa95a357132c5e063fcab74f029c806b5ffbb195d13ef52",
+      "tests/ru/hse/client/TestServerlessAccountModuleData.py": "a8632a2cf2da58d2938e2199984cec7fb62fa988370c5eab5abb9f0326eda4cc",
+      "tests/ru/hse/client/TestServerlessClientIntegrationAuth.py": "9bf2fec6c2ca3150338512edf9b4bc12691600e91b4a204cc6e300a61e9917f2",
+      "tests/ru/hse/client/TestServerlessClientIntegrationData.py": "4790414823d5bdfc58fd1502de4c33eee1f1019d1ef64c210f7a4234f2b62b55",
+      "scripts/review_tests.py": "e05c958ea5a589f8797924e480b8efc9ca2e698d1732e079037c95b83732a194",
+      "scripts/run_checks.py": "39906d6a3d6156792bc139da18be096dc6294ba260a12b671b93d7798661aec8"
+    }
+  },
+  "checks": [
+    {
+      "name": "black",
+      "command": "python -m black --check --diff src tests scripts vulture_whitelist.py",
+      "exit_code": 0,
+      "log": "black.log"
+    },
+    {
+      "name": "flake8",
+      "command": "python -m flake8 src --extend-ignore=CCR001",
+      "exit_code": 0,
+      "log": "flake8.log"
+    },
+    {
+      "name": "cognitive",
+      "command": "python -m flake8 src --select=CCR001 --max-cognitive-complexity=7",
+      "exit_code": 0,
+      "log": "cognitive.log"
+    },
+    {
+      "name": "pyrefly",
+      "command": "python -m pyrefly check",
+      "exit_code": 0,
+      "log": "pyrefly.log"
+    },
+    {
+      "name": "vulture",
+      "command": "python -m vulture src vulture_whitelist.py",
+      "exit_code": 0,
+      "log": "vulture.log"
+    },
+    {
+      "name": "bandit",
+      "command": "python -m bandit -r src",
+      "exit_code": 0,
+      "log": "bandit.log"
+    },
+    {
+      "name": "pytest",
+      "command": "python -m pytest -q",
+      "exit_code": 0,
+      "log": "pytest.log"
+    },
+    {
+      "name": "vulture-tests",
+      "command": "python -m vulture src tests vulture_whitelist.py",
+      "exit_code": 0,
+      "log": "vulture-tests.log"
+    },
+    {
+      "name": "bandit-tests-review",
+      "command": "python scripts/review_tests.py --output '/Users/ivankovalev/hse/окит/Task 6/reports/local'",
+      "exit_code": 0,
+      "log": "bandit-tests-review.log"
+    }
+  ]
+}
